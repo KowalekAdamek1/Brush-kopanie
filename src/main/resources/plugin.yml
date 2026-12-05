@@ -1,0 +1,11 @@
+name: MotykaGen
+version: 1.0
+main: pl.motykagen.MotykaGen
+api-version: '1.21'
+commands:
+  motyka:
+    description: Daje motykę 3x3, 5x5 lub 7x7
+    permission: motykagen.give
+permissions:
+  motykagen.give:
+    default: op
